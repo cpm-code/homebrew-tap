@@ -19,8 +19,9 @@ cask "quantap" do
   app "Quantap.app"
 
   postflight_steps do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "{{appdir}}/Quantap.app"]
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Quantap.app"],
+        must_succeed: false
   end
 
   zap trash: [
