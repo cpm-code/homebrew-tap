@@ -5,6 +5,8 @@ Homebrew tap for macOS apps and tools from [cpm-code](https://github.com/cpm-cod
 ## Install Quantap
 
 ```bash
+brew tap cpm-code/tap
+brew trust cpm-code/tap
 brew install --cask cpm-code/tap/quantap
 ```
 
