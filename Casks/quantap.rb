@@ -1,6 +1,6 @@
 cask "quantap" do
-  version "0.2.377"
-  sha256 "c2c8963ecbb6f994a8dae73e94a556ef6d5cf03f35ff3349a63e96ad3123aba6"
+  version "0.3.390"
+  sha256 "c5e00fe9cd04d26afeca755aea9751be8a5080b04437b60ed04bd21c9eaf0e5b"
 
   url "https://github.com/cpm-code/Quantap/releases/download/v#{version}/Quantap-#{version}.dmg"
   name "Quantap"
